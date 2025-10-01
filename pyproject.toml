@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meta_il"                
+version = "0.1.0"                 
+description = ""
+authors = [
+  { name="Shashank", email="shshnkreddy@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "jax[cuda]==0.5.0",
+    "jaxlib==0.5.0",
+    "gymnax",
+    "evosax",
+    "distrax",
+    "optax",
+    "flax",
+    "numpy",
+    "brax",
+    "wandb",
+    "flashbax",
+    "navix",
+    "ott-jax",
+    "optuna",
+    "openai",
+    "fire",
+    "rliable",
+    "matplotlib",
+    "seaborn",
+    "scikit-learn"
+]                 
+
+[tool.setuptools.packages.find]
+where = ["./src"]                   
