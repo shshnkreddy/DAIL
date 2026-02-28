@@ -45,6 +45,21 @@ python src/minatar_il_ppo.py
 ## Contact
 Email: shshnkreddy@gmail.com
 
+## Credits
+This project builds upon:
+- [PureJaxRL](https://github.com/luchris429/purejaxrl)
+- [Brax](https://github.com/google/brax)
+- [Gymnax](https://github.com/RobertTLange/gymnax)
+
 ## Citation
+If you use this work, please cite:
 ```
+@inproceedings{
+chirra2026on,
+title={On Discovering Algorithms for Adversarial Imitation Learning},
+author={Shashank Reddy Chirra and Jayden Teoh and Praveen Paruchuri and Pradeep Varakantham},
+booktitle={The Fourteenth International Conference on Learning Representations},
+year={2026},
+url={https://openreview.net/forum?id=hPz3doftL4}
+}
 ```
